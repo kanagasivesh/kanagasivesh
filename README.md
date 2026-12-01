@@ -1,16 +1,39 @@
-# React + Vite
+# Kanaga Sivesh K S 👋
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Full-Stack & Mobile Developer · Chennai, Tamil Nadu  
+Building production-ready apps with React Native, Expo, TypeScript & React
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 What I Build
 
-## React Compiler
+- **Mobile apps** — React Native · Expo · Expo Router · TypeScript  
+- **Web frontends** — React · Vite  
+- **Backends & APIs** — Node.js · REST  
+- **ML explorations** — Python · TensorFlow · scikit-learn  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📌 Projects
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🚿 [PurifiX](https://github.com/kanagasivesh/PurifiX)
+E-commerce & supply catalog for water purifiers, dispensers, and filtration systems — built full-stack with a mobile app and an admin panel.  
+`React Native` `Expo Router` `TypeScript` `Vercel`  
+👉 **[Live Demo](https://purifix-admin.vercel.app)**
+
+### 🧠 [Python & ML Bootcamp](https://github.com/kanagasivesh/ShapeAI_Python_Machine_Learning)
+Hands-on notebooks from a 7-day intensive covering Python fundamentals, Machine Learning models, and TensorFlow — built during ShapeAI bootcamp.  
+`Python` `Jupyter` `TensorFlow` `scikit-learn`
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kanagasivesh&show_icons=true&theme=github_dark&hide_border=true&count_private=true)
+
+---
+
+## 🤝 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kanaga-sivesh)
+[![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/kanagasivesh)
